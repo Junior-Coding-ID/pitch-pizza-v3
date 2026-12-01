@@ -4,7 +4,7 @@
 
 # High-Protein Pizza (1 kg)
 
-A one-line pitch for a whole 1 kg pizza carrying roughly 170 g of protein — written in 592 characters, with every gram accounted for from dough to topping. Chicken and mozzarella carry the protein load; the vegetables add colour and crunch, not filler.
+One line, 592 characters, pitching a whole 1 kg pizza with about 170 g of protein — every gram named, from flour and yogurt in the dough to chicken and mozzarella on top. Chicken and mozzarella carry the protein load; the vegetables add colour and crunch, not filler.
 
 This pizza skips token toppings: 300 g roasted chicken breast under 180 g part-skim mozzarella. Mix 180 g all-purpose flour, 100 g nonfat Greek yogurt, 4 g dry yeast, 30 g water, 8 g olive oil, 4 g salt; knead, rise, roll. Spread 100 g tomato sauce; top with chicken, mozzarella, 70 g mushrooms, 50 g red pepper and 30 g onion. That's 1,056 g in; about 1 kg out, with about 170 g protein (17 g per 100 g if baked to 1 kg). Bake in a preheated home oven at 230 C for 15-20 min, until the underside is crisp and golden. Bring it whole to the table: molten mozzarella and chicken in every slice.
 
